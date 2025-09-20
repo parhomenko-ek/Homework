@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Котоанкета</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<h1>Анкета кота</h1>
+<hr>
+
+<p><a href="secondPage.html" target="_blank">Узнать подробней о котах</a></p>
+
+<form action="не знаю, что сюда написать" method="post">
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="example@mail.com"><br><br>
+
+    <label for="password">Пароль:</label><br>
+    <input type="text" id="password" name="password" placeholder="Не менее 8 символов"><br><br>
+
+    <label for="message">Описание кота:</label><br>
+    <textarea id="message" name="message" rows="4" cols="40"
+              placeholder="Напишите всё, что знаете о своем коте. Кратко, поле не бесконечно!"></textarea><br><br>
+
+    <label>Котовьи дела:</label><br>
+    <input type="checkbox" id="interest1" name="interests" value="спать">
+    <label for="interest1">Спать</label><br>
+    <input type="checkbox" id="interest2" name="interests" value="ждать еду">
+    <label for="interest2">Ждать еду</label><br>
+    <input type="checkbox" id="interest3" name="interests" value="Есть">
+    <label for="interest3">Есть</label><br><br>
+
+    <label>Состояние кота после еды</label><br>
+    <input type="radio" id="hungry" name="cat_hunger" value="hungry">
+    <label for="hungry">Кот голоден</label><br>
+    <input type="radio" id="not_full_enough" name="cat_hunger" value="not_full_enough">
+    <label for="hungry">Кот недостаточно сыт</label><br><br>
+
+    <label>Пол:</label><br>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Кот</label><br>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Кошка</label><br><br>
+
+    <label for="breed">Порода</label><br>
+    <select id="breed" name="breed">
+        <option value="1">с помойки</option>
+        <option value="2">британка</option>
+        <option value="3">сфинкс</option>
+        <option value="4">вислоухая</option>
+        <option value="5">другая прикольная</option>
+    </select><br><br>
+
+    <label for="scratch">Любимые места для почесывания:</label><br>
+    <select id="places" name="places" multiple size="4">
+        <option value="1">За ухом</option>
+        <option value="2">Спинка</option>
+        <option value="3">Шея</option>
+        <option value="4">Пузико</option>
+    </select><br><br>
+
+    <button type="submit">Отправить</button>
+</form>
+</body>
+</html>
